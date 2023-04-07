@@ -1,7 +1,6 @@
-# Base architecture
+All architecture is based on GitHub Issues, we taken the issues from some groups and caching temporary on our services for what the next user don't need to make a request to GitHub API services.
 
-All architecture is based on GitHub Issues, we taken the issues from some groups and caching temporary on our services for what the next user dont need to make a request to GitHub API services.
-
+These services is made only for web frontend render.  
 
 ## Listing several jobs from different repositories.
 
