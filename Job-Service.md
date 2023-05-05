@@ -1,7 +1,7 @@
 The principal part of the application, this service is responsible to take issues from some GitHub repositories and transform to a Job entity using the core definitions of the application.
 
 
-## Use Cases
+## Use cases
 
 * Everyone can get a list of jobs.
 * Logged user can create a job.
