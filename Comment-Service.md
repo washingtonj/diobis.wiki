@@ -1,4 +1,4 @@
-We need to have interactions with the jobs and one of these interactions is make comments.# ## 
+We need to have interactions with the jobs and one of these interactions is make comments.
 
 ## Use cases
 * Anyone user can read all comments from a job.
